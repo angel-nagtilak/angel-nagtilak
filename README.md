@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Angel Nagtilak 👋
 
-<!--
-**angel-nagtilak/angel-nagtilak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Third-Year B.Tech CSE Student
 
-Here are some ideas to get you started:
+💻 Aspiring Machine Learning & Data Analytics Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- Interested in Machine Learning and Data Analytics.
+- Learning Python and its libraries.
+- Exploring AI-driven solutions.
+- Passionate about technology and problem-solving.
+
+### 🛠️ Technical Skills
+- Python
+- HTML
+- SQL
+- Pandas & NumPy
+- Scikit-learn
+- Data Analysis & Visualization
+
+### 📚 Projects
+- Student Placement Prediction
+- House Price Prediction
+- Music Recommendation System
+
+### 🌱 Currently Learning
+- Machine Learning with Python
+- Exploratory Data Analysis
+- Data Analytics
+
+### 🤝 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/angel-nagtilak-533933376?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+⭐ Thanks for visiting my profile!
